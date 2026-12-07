@@ -1,0 +1,27 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: black;
+    padding: 30px;
+}
+.profile {
+    background-color: white;
+    padding: 20px;
+    width: 90%;
+    border-radius: 10px;
+}
+h2, h3 {
+    color: darkblue;
+}
+img {
+    width: 230px;
+    height: 140px;
+    border-radius: 15px;
+    object-fit: cover;
+}
+p {
+    color: black;
+    font-size: 17px;
+}
+a {
+    color: skyblue;
+}
